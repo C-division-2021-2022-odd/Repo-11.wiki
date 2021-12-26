@@ -1,0 +1,4 @@
+|SL.No | Project/ Idea| Functions/Working|Components|Mechanism/Principle|Link/Cite|Team no Roll no and Name |
+|------|--------|----------|----------|---------|----|-------------------------|
+|1|Hypnotic Machine| Contionus ball moves in a path and lifter picks the ball and place it in the initial position and repeats same|ball , wood, inclined plane with stand,rod|It is continuous process and does not stop until external force is applied|Pinterest:https://pin.it/6QxcqAE|Team 11, 358 ,Amar Kavalapure|
+|2|Show piece|It rotates like a disc and a straight rod passes through the x shaped metal due to rotation|Rod shaped,x shaped,disc made of metal |It works on the principal of hyperbolic effect|Pinterest:https://pin.it/6UrK1GB|Team 11, 358, Amar Kavalapure|
